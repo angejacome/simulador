@@ -1,0 +1,204 @@
+[
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "vf",
+    "pregunta": "El inventario controla equipos.",
+    "opciones": ["Verdadero", "Falso"],
+    "respuesta": ["Verdadero"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "vf",
+    "pregunta": "Verificación no requiere registro.",
+    "opciones": ["Verdadero", "Falso"],
+    "respuesta": ["Falso"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "vf",
+    "pregunta": "Informes técnicos documentan hallazgos.",
+    "opciones": ["Verdadero", "Falso"],
+    "respuesta": ["Verdadero"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "vf",
+    "pregunta": "La trazabilidad permite seguimiento.",
+    "opciones": ["Verdadero", "Falso"],
+    "respuesta": ["Verdadero"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "vf",
+    "pregunta": "Control de calidad no es necesario.",
+    "opciones": ["Verdadero", "Falso"],
+    "respuesta": ["Falso"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "vf",
+    "pregunta": "Protocolos guían procesos.",
+    "opciones": ["Verdadero", "Falso"],
+    "respuesta": ["Verdadero"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "vf",
+    "pregunta": "Verificar implica pruebas.",
+    "opciones": ["Verdadero", "Falso"],
+    "respuesta": ["Verdadero"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "vf",
+    "pregunta": "Inventario no necesita actualización.",
+    "opciones": ["Verdadero", "Falso"],
+    "respuesta": ["Falso"]
+  },
+
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "multiple",
+    "pregunta": "¿Qué es inventario?",
+    "opciones": ["Lista equipos", "Reparación", "Diagnóstico", "Red"],
+    "respuesta": ["Lista equipos"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "multiple",
+    "pregunta": "¿Qué es trazabilidad?",
+    "opciones": ["Pérdida", "Seguimiento", "Daño", "Red"],
+    "respuesta": ["Seguimiento"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "multiple",
+    "pregunta": "¿Qué documento registra fallas?",
+    "opciones": ["Informe", "Carta", "Memo", "Libro"],
+    "respuesta": ["Informe"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "multiple",
+    "pregunta": "¿Qué es verificación?",
+    "opciones": ["Ignorar", "Comprobar", "Eliminar", "Instalar"],
+    "respuesta": ["Comprobar"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "multiple",
+    "pregunta": "¿Qué mide calidad?",
+    "opciones": ["Rendimiento", "Color", "Tamaño", "Marca"],
+    "respuesta": ["Rendimiento"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "multiple",
+    "pregunta": "¿Qué asegura proceso de inspección?",
+    "opciones": ["Normas", "Juego", "Error", "Virus"],
+    "respuesta": ["Normas"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "multiple",
+    "pregunta": "¿Qué es protocolo?",
+    "opciones": ["Guía", "Juego", "Error", "Virus"],
+    "respuesta": ["Guía"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "multiple",
+    "pregunta": "¿Qué controla equipos?",
+    "opciones": ["Inventario", "CPU", "RAM", "Monitor"],
+    "respuesta": ["Inventario"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "multiple",
+    "pregunta": "¿Qué registra datos?",
+    "opciones": ["Teclado", "CPU", "Mouse", "Sistema"],
+    "respuesta": ["Sistema"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "multiple",
+    "pregunta": "¿Qué es auditoría?",
+    "opciones": ["Error", "Juego", "Revisión", "Virus"],
+    "respuesta": ["Revisión"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "multiple",
+    "pregunta": "¿Qué evalúa el estado de un equipo?",
+    "opciones": ["Virus", "Juego", "Verificación", "Error"],
+    "respuesta": ["Verificación"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "multiple",
+    "pregunta": "¿Qué permite control?",
+    "opciones": ["Registro", "Olvido", "Error", "Virus"],
+    "respuesta": ["Registro"]
+  },
+
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "emparejamiento",
+    "pregunta": "Relaciona el proceso con su finalidad",
+    "opciones": ["Diagnóstico", "Verificación", "Inventario"],
+    "respuesta": {
+      "Diagnóstico": "Detección de fallas",
+      "Verificación": "Validación",
+      "Inventario": "Registro"
+    },
+    "extra": ["Detección de fallas", "Validación", "Registro"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "emparejamiento",
+    "pregunta": "Relaciona el concepto con su función",
+    "opciones": ["Seguridad informática", "Radiocomunicación", "Conectividad"],
+    "respuesta": {
+      "Seguridad informática": "Protección de datos",
+      "Radiocomunicación": "Uso de frecuencias",
+      "Conectividad": "Conexión de red"
+    },
+    "extra": ["Protección de datos", "Uso de frecuencias", "Conexión de red"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "emparejamiento",
+    "pregunta": "Relaciona el tipo de falla",
+    "opciones": ["Lógica", "Física", "Red"],
+    "respuesta": {
+      "Lógica": "Software",
+      "Física": "Hardware",
+      "Red": "Conectividad"
+    },
+    "extra": ["Software", "Hardware", "Conectividad"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "emparejamiento",
+    "pregunta": "Relaciona el proceso técnico",
+    "opciones": ["Validación", "Control", "Supervisión"],
+    "respuesta": {
+      "Validación": "Confirmación",
+      "Control": "Verificación",
+      "Supervisión": "Monitoreo"
+    },
+    "extra": ["Confirmación", "Verificación", "Monitoreo"]
+  },
+  {
+    "tema": "Gestión y Verificación Técnica",
+    "tipo": "emparejamiento",
+    "pregunta": "Relaciona el elemento con su función",
+    "opciones": ["Protocolo", "Procedimiento", "Norma"],
+    "respuesta": {
+      "Protocolo": "Guía",
+      "Procedimiento": "Instrucción",
+      "Norma": "Regla"
+    },
+    "extra": ["Guía", "Instrucción", "Regla"]
+  }
+]

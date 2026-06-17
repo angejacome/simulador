@@ -1,0 +1,282 @@
+[
+    {
+        "tema": "Fundamentos",
+        "tipo": "multiple",
+        "pregunta": "¿Qué componente almacena temporalmente la información mientras se ejecutan programas?",
+        "opciones": [
+            "CPU",
+            "RAM",
+            "SSD",
+            "BIOS"
+        ],
+        "respuesta": [
+            "RAM"
+        ]
+    },
+    {
+        "tema": "Fundamentos",
+        "tipo": "multiple",
+        "pregunta": "¿Qué dispositivo convierte corriente alterna en corriente continua dentro de un computador?",
+        "opciones": [
+            "CPU",
+            "Monitor",
+            "Fuente de poder",
+            "Disco duro"
+        ],
+        "respuesta": [
+            "Fuente de poder"
+        ]
+    },
+    {
+        "tema": "Fundamentos",
+        "tipo": "multiple",
+        "pregunta": "¿Qué componente conecta todos los dispositivos internos del computador?",
+        "opciones": [
+            "Tarjeta madre",
+            "RAM",
+            "Fuente",
+            "BIOS"
+        ],
+        "respuesta": [
+            "Tarjeta madre"
+        ]
+    },
+    {
+        "tema": "Redes",
+        "tipo": "multiple",
+        "pregunta": "¿Cuál es la función principal de un switch?",
+        "opciones": [
+            "Imprimir documentos",
+            "Interconectar equipos en una red",
+            "Procesar datos",
+            "Almacenar información"
+        ],
+        "respuesta": [
+            "Interconectar equipos en una red"
+        ]
+    },
+    {
+        "tema": "Redes",
+        "tipo": "multiple",
+        "pregunta": "¿Qué protocolo se utiliza para navegar páginas web seguras?",
+        "opciones": [
+            "FTP",
+            "SMTP",
+            "HTTPS",
+            "SNMP"
+        ],
+        "respuesta": [
+            "HTTPS"
+        ]
+    },
+    {
+        "tema": "Redes",
+        "tipo": "multiple",
+        "pregunta": "¿Qué significa LAN?",
+        "opciones": [
+            "Local Area Network",
+            "Long Access Network",
+            "Local Access Node",
+            "Line Area Node"
+        ],
+        "respuesta": [
+            "Local Area Network"
+        ]
+    },
+    {
+        "tema": "Redes",
+        "tipo": "vf",
+        "pregunta": "Una dirección IP identifica un dispositivo dentro de una red.",
+        "opciones": [
+            "Verdadero",
+            "Falso"
+        ],
+        "respuesta": [
+            "Verdadero"
+        ]
+    },
+    {
+        "tema": "Redes",
+        "tipo": "vf",
+        "pregunta": "El cable RJ45 se utiliza para conexiones Ethernet.",
+        "opciones": [
+            "Verdadero",
+            "Falso"
+        ],
+        "respuesta": [
+            "Verdadero"
+        ]
+    },
+    {
+        "tema": "Seguridad",
+        "tipo": "multiple",
+        "pregunta": "¿Qué busca obtener un ataque de phishing?",
+        "opciones": [
+            "Información confidencial",
+            "Memoria RAM",
+            "Drivers",
+            "Hardware"
+        ],
+        "respuesta": [
+            "Información confidencial"
+        ]
+    },
+    {
+        "tema": "Seguridad",
+        "tipo": "multiple",
+        "pregunta": "¿Cuál es la mejor práctica para proteger contraseñas?",
+        "opciones": [
+            "Compartirlas",
+            "Usar la misma en todos los sistemas",
+            "Utilizar contraseñas fuertes",
+            "Anotarlas en el monitor"
+        ],
+        "respuesta": [
+            "Utilizar contraseñas fuertes"
+        ]
+    },
+    {
+        "tema": "Seguridad",
+        "tipo": "vf",
+        "pregunta": "Actualizar el sistema operativo ayuda a mejorar la seguridad.",
+        "opciones": [
+            "Verdadero",
+            "Falso"
+        ],
+        "respuesta": [
+            "Verdadero"
+        ]
+    },
+    {
+        "tema": "Seguridad",
+        "tipo": "vf",
+        "pregunta": "El malware es software diseñado para proteger equipos.",
+        "opciones": [
+            "Verdadero",
+            "Falso"
+        ],
+        "respuesta": [
+            "Falso"
+        ]
+    },
+    {
+        "tema": "Soporte Técnico",
+        "tipo": "multiple",
+        "pregunta": "¿Cuál es el primer paso antes de reemplazar un componente?",
+        "opciones": [
+            "Desechar el equipo",
+            "Diagnosticar el problema",
+            "Formatear",
+            "Actualizar Windows"
+        ],
+        "respuesta": [
+            "Diagnosticar el problema"
+        ]
+    },
+    {
+        "tema": "Soporte Técnico",
+        "tipo": "multiple",
+        "pregunta": "¿Qué herramienta permite verificar conectividad de red?",
+        "opciones": [
+            "Word",
+            "Ping",
+            "Excel",
+            "Paint"
+        ],
+        "respuesta": [
+            "Ping"
+        ]
+    },
+    {
+        "tema": "Soporte Técnico",
+        "tipo": "vf",
+        "pregunta": "El mantenimiento preventivo ayuda a reducir fallas futuras.",
+        "opciones": [
+            "Verdadero",
+            "Falso"
+        ],
+        "respuesta": [
+            "Verdadero"
+        ]
+    },
+    {
+        "tema": "Inventario",
+        "tipo": "multiple",
+        "pregunta": "¿Cuál es el objetivo principal del inventario tecnológico?",
+        "opciones": [
+            "Controlar activos",
+            "Eliminar equipos",
+            "Instalar software",
+            "Configurar redes"
+        ],
+        "respuesta": [
+            "Controlar activos"
+        ]
+    },
+    {
+        "tema": "Inventario",
+        "tipo": "multiple",
+        "pregunta": "¿Qué permite la trazabilidad?",
+        "opciones": [
+            "Seguir el historial de un activo",
+            "Eliminar registros",
+            "Borrar equipos",
+            "Actualizar drivers"
+        ],
+        "respuesta": [
+            "Seguir el historial de un activo"
+        ]
+    },
+    {
+        "tema": "Inventario",
+        "tipo": "vf",
+        "pregunta": "La etiqueta institucional facilita la identificación de equipos.",
+        "opciones": [
+            "Verdadero",
+            "Falso"
+        ],
+        "respuesta": [
+            "Verdadero"
+        ]
+    },
+    {
+        "tema": "Inventario",
+        "tipo": "emparejamiento",
+        "pregunta": "Relaciona el activo con su categoría",
+        "opciones": [
+            "Monitor",
+            "Teclado",
+            "Laptop"
+        ],
+        "respuesta": {
+            "Monitor": "Salida",
+            "Teclado": "Entrada",
+            "Laptop": "Equipo informático"
+        },
+        "extra": [
+            "Salida",
+            "Entrada",
+            "Equipo informático"
+        ]
+    },
+    {
+        "tema": "Seguridad",
+        "tipo": "emparejamiento",
+        "pregunta": "Relaciona el concepto con su función",
+        "opciones": [
+            "Firewall",
+            "Antivirus",
+            "Backup"
+        ],
+        "respuesta": {
+            "Firewall": "Protección de red",
+            "Antivirus": "Detección de amenazas",
+            "Backup": "Respaldo de información"
+        },
+        "extra": [
+            "Protección de red",
+            "Detección de amenazas",
+            "Respaldo de información"
+        ]
+    }
+]

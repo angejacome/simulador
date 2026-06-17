@@ -1,0 +1,142 @@
+[
+  {
+    "tema": "Fundamentos",
+    "tipo": "vf",
+    "pregunta": "La RAM almacena datos de forma permanente.",
+    "opciones": ["Verdadero", "Falso"],
+    "respuesta": ["Falso"]
+  },
+  {
+    "tema": "Fundamentos",
+    "tipo": "vf",
+    "pregunta": "El CPU es el cerebro del computador.",
+    "opciones": ["Verdadero", "Falso"],
+    "respuesta": ["Verdadero"]
+  },
+  {
+    "tema": "Fundamentos",
+    "tipo": "vf",
+    "pregunta": "Un disco duro es un dispositivo de entrada.",
+    "opciones": ["Verdadero", "Falso"],
+    "respuesta": ["Falso"]
+  },
+  {
+    "tema": "Fundamentos",
+    "tipo": "vf",
+    "pregunta": "Los periféricos incluyen teclado y mouse.",
+    "opciones": ["Verdadero", "Falso"],
+    "respuesta": ["Verdadero"]
+  },
+  {
+    "tema": "Fundamentos",
+    "tipo": "vf",
+    "pregunta": "Android es un sistema operativo.",
+    "opciones": ["Verdadero", "Falso"],
+    "respuesta": ["Verdadero"]
+  },
+  {
+    "tema": "Fundamentos",
+    "tipo": "vf",
+    "pregunta": "La fuente de poder almacena datos.",
+    "opciones": ["Verdadero", "Falso"],
+    "respuesta": ["Falso"]
+  },
+  {
+    "tema": "Fundamentos",
+    "tipo": "vf",
+    "pregunta": "El monitor es un dispositivo de salida.",
+    "opciones": ["Verdadero", "Falso"],
+    "respuesta": ["Verdadero"]
+  },
+  {
+    "tema": "Fundamentos",
+    "tipo": "vf",
+    "pregunta": "La BIOS inicia el sistema.",
+    "opciones": ["Verdadero", "Falso"],
+    "respuesta": ["Verdadero"]
+  },
+  {
+    "tema": "Fundamentos",
+    "tipo": "multiple",
+    "pregunta": "¿Qué componente procesa datos?",
+    "opciones": ["RAM", "CPU", "HDD", "Monitor"],
+    "respuesta": ["CPU"]
+  },
+  {
+    "tema": "Fundamentos",
+    "tipo": "multiple",
+    "pregunta": "¿Cuál dispositivo sirve para el almacenamiento?",
+    "opciones": ["Teclado", "RAM", "Disco duro", "Mouse"],
+    "respuesta": ["Disco duro"]
+  },
+  {
+    "tema": "Fundamentos",
+    "tipo": "multiple",
+    "pregunta": "¿Qué es hardware?",
+    "opciones": ["Programas", "Sistema operativo", "Parte física", "Red"],
+    "respuesta": ["Parte física"]
+  },
+  {
+    "tema": "Fundamentos",
+    "tipo": "multiple",
+    "pregunta": "¿Qué es software?",
+    "opciones": ["Parte física", "Programas", "Cable", "Disco"],
+    "respuesta": ["Programas"]
+  },
+  {
+    "tema": "Fundamentos",
+    "tipo": "multiple",
+    "pregunta": "¿Cuál es un periférico de entrada?",
+    "opciones": ["Monitor", "Impresora", "Teclado", "Parlante"],
+    "respuesta": ["Teclado"]
+  },
+  {
+    "tema": "Fundamentos",
+    "tipo": "multiple",
+    "pregunta": "¿Cuál es un sistema operativo?",
+    "opciones": ["Word", "Windows", "Excel", "PDF"],
+    "respuesta": ["Windows"]
+  },
+  {
+    "tema": "Fundamentos",
+    "tipo": "multiple",
+    "pregunta": "¿Qué almacena temporalmente datos?",
+    "opciones": ["HDD", "RAM", "CPU", "BIOS"],
+    "respuesta": ["RAM"]
+  },
+  {
+    "tema": "Fundamentos",
+    "tipo": "multiple",
+    "pregunta": "¿Qué muestra información?",
+    "opciones": ["CPU", "Monitor", "RAM", "Fuente"],
+    "respuesta": ["Monitor"]
+  },
+  {
+    "tema": "Fundamentos",
+    "tipo": "multiple",
+    "pregunta": "¿Qué conecta componentes?",
+    "opciones": ["Placa madre", "RAM", "Disco", "Mouse"],
+    "respuesta": ["Placa madre"]
+  },
+  {
+    "tema": "Fundamentos",
+    "tipo": "multiple",
+    "pregunta": "¿Qué es un dispositivo móvil?",
+    "opciones": ["PC", "Smartphone", "Monitor", "CPU"],
+    "respuesta": ["Smartphone"]
+  },
+  {
+    "tema": "Fundamentos",
+    "tipo": "multiple",
+    "pregunta": "¿Qué permite interacción?",
+    "opciones": ["CPU", "Interfaz", "RAM", "BIOS"],
+    "respuesta": ["Interfaz"]
+  },
+  {
+    "tema": "Fundamentos",
+    "tipo": "multiple",
+    "pregunta": "¿Qué es periférico de salida?",
+    "opciones": ["Mouse", "Monitor", "Teclado", "Scanner"],
+    "respuesta": ["Monitor"]
+  }
+]

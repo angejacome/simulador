@@ -1,0 +1,282 @@
+[
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es un Activo tecnológico?",
+        "respuesta": [
+            "Bien informático o tecnológico perteneciente a la institución, sujeto a control, inventario, custodia y seguimiento."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es un Acta de entrega-recepción?",
+        "respuesta": [
+            "Documento formal mediante el cual se registra la entrega o recepción de un dispositivo tecnológico."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es un Antivirus?",
+        "respuesta": [
+            "Software especializado en la detección, prevención, bloqueo y eliminación de amenazas informáticas."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es un Backup o copia de seguridad?",
+        "respuesta": [
+            "Proceso de respaldo de información para garantizar su recuperación en caso de pérdida o incidente."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es BIOS/UEFI?",
+        "respuesta": [
+            "Sistema básico de configuración y arranque que inicializa el hardware antes del sistema operativo."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es una Bitácora?",
+        "respuesta": [
+            "Registro cronológico y organizado de eventos, actividades e incidencias técnicas."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es Conectividad?",
+        "respuesta": [
+            "Capacidad de un dispositivo para comunicarse con otros equipos, redes o servicios."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es un Controlador o Driver?",
+        "respuesta": [
+            "Programa que permite la comunicación entre el sistema operativo y un componente de hardware."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es un Custodio del equipo?",
+        "respuesta": [
+            "Funcionario responsable del uso, resguardo y administración de un activo tecnológico."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es un Diagnóstico técnico?",
+        "respuesta": [
+            "Proceso de análisis y evaluación para identificar fallas y determinar acciones correctivas."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es un Dispositivo periférico?",
+        "respuesta": [
+            "Elemento externo conectado a un equipo que permite entrada, salida o interacción con información."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es una Etiqueta institucional?",
+        "respuesta": [
+            "Identificador físico colocado en un activo tecnológico para control y trazabilidad."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es Hardware?",
+        "respuesta": [
+            "Conjunto de componentes físicos que integran un sistema informático."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es un Inventario tecnológico?",
+        "respuesta": [
+            "Registro administrativo y técnico de los activos tecnológicos institucionales."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es una Dirección IP?",
+        "respuesta": [
+            "Identificador numérico asignado a un dispositivo dentro de una red."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es una Laptop?",
+        "respuesta": [
+            "Equipo informático portátil diseñado para movilidad y uso en distintos espacios."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es Malware?",
+        "respuesta": [
+            "Software malicioso diseñado para dañar o comprometer sistemas informáticos."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es Mantenimiento preventivo?",
+        "respuesta": [
+            "Acciones programadas orientadas a conservar el correcto funcionamiento de los equipos."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es un Monitor?",
+        "respuesta": [
+            "Dispositivo periférico de salida que permite visualizar información procesada."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es Phishing?",
+        "respuesta": [
+            "Técnica de fraude informático para obtener información confidencial mediante engaños."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es un Puerto RJ45?",
+        "respuesta": [
+            "Interfaz física utilizada para conexiones de red cableada Ethernet."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es una Reasignación?",
+        "respuesta": [
+            "Proceso mediante el cual un activo tecnológico cambia de usuario o dependencia."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es una Red institucional?",
+        "respuesta": [
+            "Infraestructura tecnológica que interconecta dispositivos, sistemas y usuarios."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es el Saneamiento de información?",
+        "respuesta": [
+            "Procedimiento para eliminar o proteger información antes de reutilizar o transferir equipos."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es Seguridad de la información?",
+        "respuesta": [
+            "Conjunto de controles destinados a proteger la confidencialidad, integridad y disponibilidad de la información."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es un Sistema operativo?",
+        "respuesta": [
+            "Software principal que administra los recursos del hardware y ejecuta programas."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es Software?",
+        "respuesta": [
+            "Conjunto de programas e instrucciones que permiten el funcionamiento de un sistema informático."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es Software no autorizado?",
+        "respuesta": [
+            "Programa instalado sin aprobación institucional y que puede generar riesgos técnicos o de seguridad."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es Soporte técnico?",
+        "respuesta": [
+            "Acciones destinadas a atender, diagnosticar y corregir incidentes tecnológicos."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es un Switch?",
+        "respuesta": [
+            "Dispositivo de red que interconecta equipos dentro de una red local."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es un Ticket de soporte?",
+        "respuesta": [
+            "Registro formal de una incidencia o requerimiento técnico."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es Trazabilidad?",
+        "respuesta": [
+            "Capacidad de identificar y seguir el historial, ubicación y estado de un activo tecnológico."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es Verificación funcional?",
+        "respuesta": [
+            "Proceso técnico para comprobar que un dispositivo opera correctamente."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es Verificación física?",
+        "respuesta": [
+            "Inspección visual y material para identificar daños o condiciones del equipo."
+        ]
+    },
+    {
+        "tema": "Glosario",
+        "tipo": "concepto",
+        "pregunta": "¿Qué es un Verificador de Dispositivos Tecnológicos?",
+        "respuesta": [
+            "Servidor responsable de inspeccionar, validar y controlar el estado físico, funcional y documental de los dispositivos tecnológicos."
+        ]
+    }
+]

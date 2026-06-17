@@ -1,0 +1,368 @@
+[
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "vf",
+        "pregunta": "Optimizar mejora rendimiento de un equipo.",
+        "opciones": [
+            "Verdadero",
+            "Falso"
+        ],
+        "respuesta": [
+            "Verdadero"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "vf",
+        "pregunta": "Las redes no afectan equipos.",
+        "opciones": [
+            "Verdadero",
+            "Falso"
+        ],
+        "respuesta": [
+            "Falso"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "vf",
+        "pregunta": "La seguridad protege datos.",
+        "opciones": [
+            "Verdadero",
+            "Falso"
+        ],
+        "respuesta": [
+            "Verdadero"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "vf",
+        "pregunta": "La configuración avanzada mejora el desempeño.",
+        "opciones": [
+            "Verdadero",
+            "Falso"
+        ],
+        "respuesta": [
+            "Verdadero"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "vf",
+        "pregunta": "La automatización reduce tiempo en realizar un proceso.",
+        "opciones": [
+            "Verdadero",
+            "Falso"
+        ],
+        "respuesta": [
+            "Verdadero"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "vf",
+        "pregunta": "El análisis no es necesario.",
+        "opciones": [
+            "Verdadero",
+            "Falso"
+        ],
+        "respuesta": [
+            "Falso"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "vf",
+        "pregunta": "Actualizar mejora la seguridad.",
+        "opciones": [
+            "Verdadero",
+            "Falso"
+        ],
+        "respuesta": [
+            "Verdadero"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "multiple",
+        "pregunta": "¿Qué es optimización?",
+        "opciones": [
+            "Mejorar",
+            "Dañar",
+            "Ignorar",
+            "Borrar"
+        ],
+        "respuesta": [
+            "Mejorar"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "multiple",
+        "pregunta": "¿Qué es una red?",
+        "opciones": [
+            "Conexión",
+            "CPU",
+            "RAM",
+            "Disco"
+        ],
+        "respuesta": [
+            "Conexión"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "multiple",
+        "pregunta": "¿Qué protege los datos?",
+        "opciones": [
+            "Seguridad",
+            "Virus",
+            "Error",
+            "Polvo"
+        ],
+        "respuesta": [
+            "Seguridad"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "multiple",
+        "pregunta": "¿Qué mejora el rendimiento?",
+        "opciones": [
+            "Borrar",
+            "Ignorar",
+            "Apagar",
+            "Optimizar"
+        ],
+        "respuesta": [
+            "Optimizar"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "multiple",
+        "pregunta": "¿Qué es una IP?",
+        "opciones": [
+            "Dirección",
+            "Error",
+            "Virus",
+            "Cable"
+        ],
+        "respuesta": [
+            "Dirección"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "multiple",
+        "pregunta": "¿Qué es un firewall?",
+        "opciones": [
+            "RAM",
+            "Error",
+            "Protección",
+            "CPU"
+        ],
+        "respuesta": [
+            "Protección"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "multiple",
+        "pregunta": "¿Qué es una actualización?",
+        "opciones": [
+            "Mejora",
+            "Error",
+            "Virus",
+            "Cable"
+        ],
+        "respuesta": [
+            "Mejora"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "multiple",
+        "pregunta": "¿Qué automatiza procesos?",
+        "opciones": [
+            "Scripts",
+            "Mouse",
+            "RAM",
+            "CPU"
+        ],
+        "respuesta": [
+            "Scripts"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "multiple",
+        "pregunta": "¿Qué analiza fallas?",
+        "opciones": [
+            "Juego",
+            "Diagnóstico",
+            "Error",
+            "Virus"
+        ],
+        "respuesta": [
+            "Diagnóstico"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "multiple",
+        "pregunta": "¿Qué optimiza un sistema?",
+        "opciones": [
+            "Configuración",
+            "Error",
+            "Virus",
+            "Cable"
+        ],
+        "respuesta": [
+            "Configuración"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "multiple",
+        "pregunta": "¿Qué mejora una red?",
+        "opciones": [
+            "Configuración",
+            "Error",
+            "Virus",
+            "Cable"
+        ],
+        "respuesta": [
+            "Configuración"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "multiple",
+        "pregunta": "¿Qué protege una red?",
+        "opciones": [
+            "Firewall",
+            "Error",
+            "Virus",
+            "Cable"
+        ],
+        "respuesta": [
+            "Firewall"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "multiple",
+        "pregunta": "¿Qué reduce fallas?",
+        "opciones": [
+            "Mantenimiento",
+            "Error",
+            "Virus",
+            "Cable"
+        ],
+        "respuesta": [
+            "Mantenimiento"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "emparejamiento",
+        "pregunta": "Relaciona el concepto con su función",
+        "opciones": [
+            "Optimización",
+            "Rendimiento",
+            "Análisis"
+        ],
+        "respuesta": {
+            "Optimización": "Mejora",
+            "Rendimiento": "Eficiencia",
+            "Análisis": "Evaluación"
+        },
+        "extra": [
+            "Mejora",
+            "Eficiencia",
+            "Evaluación"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "emparejamiento",
+        "pregunta": "Relaciona el término con su significado",
+        "opciones": [
+            "Trazabilidad",
+            "Auditoría",
+            "Informe"
+        ],
+        "respuesta": {
+            "Trazabilidad": "Seguimiento",
+            "Auditoría": "Evaluación",
+            "Informe": "Documentación"
+        },
+        "extra": [
+            "Seguimiento",
+            "Evaluación",
+            "Documentación"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "emparejamiento",
+        "pregunta": "Relaciona el concepto",
+        "opciones": [
+            "Incidente",
+            "Riesgo",
+            "Seguridad"
+        ],
+        "respuesta": {
+            "Incidente": "Problema",
+            "Riesgo": "Probabilidad",
+            "Seguridad": "Protección"
+        },
+        "extra": [
+            "Problema",
+            "Probabilidad",
+            "Protección"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "emparejamiento",
+        "pregunta": "Relaciona el principio",
+        "opciones": [
+            "Confidencialidad",
+            "Integridad",
+            "Disponibilidad"
+        ],
+        "respuesta": {
+            "Confidencialidad": "Protección de datos",
+            "Integridad": "Exactitud",
+            "Disponibilidad": "Acceso"
+        },
+        "extra": [
+            "Protección de datos",
+            "Exactitud",
+            "Acceso"
+        ]
+    },
+    {
+        "tema": "Análisis Técnico y Optimización",
+        "tipo": "emparejamiento",
+        "pregunta": "Relaciona el proceso",
+        "opciones": [
+            "Monitoreo",
+            "Control",
+            "Mejora"
+        ],
+        "respuesta": {
+            "Monitoreo": "Supervisión",
+            "Control": "Corrección",
+            "Mejora": "Evaluación continua"
+        },
+        "extra": [
+            "Supervisión",
+            "Corrección",
+            "Evaluación continua"
+        ]
+    }
+]

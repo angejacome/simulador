@@ -1,0 +1,368 @@
+[
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "vf",
+        "pregunta": "Reiniciar puede solucionar fallas.",
+        "opciones": [
+            "Verdadero",
+            "Falso"
+        ],
+        "respuesta": [
+            "Verdadero"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "vf",
+        "pregunta": "Un virus mejora el rendimiento.",
+        "opciones": [
+            "Verdadero",
+            "Falso"
+        ],
+        "respuesta": [
+            "Falso"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "vf",
+        "pregunta": "Formatear elimina datos.",
+        "opciones": [
+            "Verdadero",
+            "Falso"
+        ],
+        "respuesta": [
+            "Verdadero"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "vf",
+        "pregunta": "Drivers permiten funcionamiento del hardware.",
+        "opciones": [
+            "Verdadero",
+            "Falso"
+        ],
+        "respuesta": [
+            "Verdadero"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "vf",
+        "pregunta": "El polvo no afecta equipos.",
+        "opciones": [
+            "Verdadero",
+            "Falso"
+        ],
+        "respuesta": [
+            "Falso"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "vf",
+        "pregunta": "El software no falla.",
+        "opciones": [
+            "Verdadero",
+            "Falso"
+        ],
+        "respuesta": [
+            "Falso"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "vf",
+        "pregunta": "Antivirus protege el sistema.",
+        "opciones": [
+            "Verdadero",
+            "Falso"
+        ],
+        "respuesta": [
+            "Verdadero"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "multiple",
+        "pregunta": "¿Qué es diagnóstico?",
+        "opciones": [
+            "Reparar",
+            "Analizar falla",
+            "Comprar",
+            "Instalar"
+        ],
+        "respuesta": [
+            "Analizar falla"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "multiple",
+        "pregunta": "¿Qué herramienta mide voltaje?",
+        "opciones": [
+            "Multímetro",
+            "Mouse",
+            "CPU",
+            "Monitor"
+        ],
+        "respuesta": [
+            "Multímetro"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "multiple",
+        "pregunta": "¿Qué causa lentitud?",
+        "opciones": [
+            "RAM baja",
+            "Monitor",
+            "Mouse",
+            "Teclado"
+        ],
+        "respuesta": [
+            "RAM baja"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "multiple",
+        "pregunta": "¿Qué elimina virus?",
+        "opciones": [
+            "BIOS",
+            "Antivirus",
+            "RAM",
+            "HDD"
+        ],
+        "respuesta": [
+            "Antivirus"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "multiple",
+        "pregunta": "¿Qué es driver?",
+        "opciones": [
+            "Programa",
+            "Hardware",
+            "Cable",
+            "Virus"
+        ],
+        "respuesta": [
+            "Programa"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "multiple",
+        "pregunta": "¿Qué hacer ante fallo?",
+        "opciones": [
+            "Ignorar",
+            "Diagnosticar",
+            "Golpear",
+            "Apagar"
+        ],
+        "respuesta": [
+            "Diagnosticar"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "multiple",
+        "pregunta": "¿Qué es mantenimiento preventivo?",
+        "opciones": [
+            "Reparar",
+            "Evitar fallas",
+            "Formatear",
+            "Instalar"
+        ],
+        "respuesta": [
+            "Evitar fallas"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "multiple",
+        "pregunta": "¿Qué es mantenimiento correctivo?",
+        "opciones": [
+            "Evitar",
+            "Reparar",
+            "Limpiar",
+            "Medir"
+        ],
+        "respuesta": [
+            "Reparar"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "multiple",
+        "pregunta": "¿Qué software detecta errores?",
+        "opciones": [
+            "Diagnóstico",
+            "Word",
+            "Excel",
+            "Paint"
+        ],
+        "respuesta": [
+            "Diagnóstico"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "multiple",
+        "pregunta": "¿Qué afecta hardware?",
+        "opciones": [
+            "Polvo",
+            "Software",
+            "Red",
+            "Archivo"
+        ],
+        "respuesta": [
+            "Polvo"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "multiple",
+        "pregunta": "¿Qué es backup?",
+        "opciones": [
+            "Eliminar",
+            "Copia",
+            "Virus",
+            "RAM"
+        ],
+        "respuesta": [
+            "Copia"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "multiple",
+        "pregunta": "¿Qué causa sobrecalentamiento?",
+        "opciones": [
+            "Limpieza",
+            "Polvo",
+            "Orden",
+            "Software"
+        ],
+        "respuesta": [
+            "Polvo"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "multiple",
+        "pregunta": "¿Qué hacer primero?",
+        "opciones": [
+            "Cambiar",
+            "Analizar",
+            "Botar",
+            "Ignorar"
+        ],
+        "respuesta": [
+            "Analizar"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "emparejamiento",
+        "pregunta": "Relaciona el término con su función",
+        "opciones": [
+            "Antivirus",
+            "Driver",
+            "Router"
+        ],
+        "respuesta": {
+            "Antivirus": "Protección",
+            "Driver": "Controlador",
+            "Router": "Conexión de red"
+        },
+        "extra": [
+            "Protección",
+            "Controlador",
+            "Conexión de red"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "emparejamiento",
+        "pregunta": "Relaciona el concepto con su acción",
+        "opciones": [
+            "Formatear",
+            "Instalar",
+            "Reiniciar"
+        ],
+        "respuesta": {
+            "Formatear": "Borrar datos",
+            "Instalar": "Configurar software",
+            "Reiniciar": "Volver a encender sistema"
+        },
+        "extra": [
+            "Borrar datos",
+            "Configurar software",
+            "Volver a encender sistema"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "emparejamiento",
+        "pregunta": "Relaciona el elemento con su función",
+        "opciones": [
+            "IP",
+            "Ping",
+            "Red LAN"
+        ],
+        "respuesta": {
+            "IP": "Identificación",
+            "Ping": "Prueba de conexión",
+            "Red LAN": "Red local"
+        },
+        "extra": [
+            "Identificación",
+            "Prueba de conexión",
+            "Red local"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "emparejamiento",
+        "pregunta": "Relaciona el mantenimiento con su objetivo",
+        "opciones": [
+            "Preventivo",
+            "Correctivo",
+            "Predictivo"
+        ],
+        "respuesta": {
+            "Preventivo": "Evitar fallas",
+            "Correctivo": "Reparar",
+            "Predictivo": "Anticipar fallas"
+        },
+        "extra": [
+            "Evitar fallas",
+            "Reparar",
+            "Anticipar fallas"
+        ]
+    },
+    {
+        "tema": "Diagnóstico y Soporte Técnico",
+        "tipo": "emparejamiento",
+        "pregunta": "Relaciona el componente con su uso",
+        "opciones": [
+            "BIOS",
+            "Sistema operativo",
+            "Software"
+        ],
+        "respuesta": {
+            "BIOS": "Inicio del sistema",
+            "Sistema operativo": "Gestión del equipo",
+            "Software": "Programas"
+        },
+        "extra": [
+            "Inicio del sistema",
+            "Gestión del equipo",
+            "Programas"
+        ]
+    }
+]
