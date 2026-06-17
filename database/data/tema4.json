@@ -74,7 +74,7 @@
     {
         "tema": "Análisis Técnico y Optimización",
         "tipo": "vf",
-        "pregunta": "Actualizar mejora la seguridad.",
+        "pregunta": "Actualizar mejora seguridad.",
         "opciones": [
             "Verdadero",
             "Falso"
@@ -100,7 +100,7 @@
     {
         "tema": "Análisis Técnico y Optimización",
         "tipo": "multiple",
-        "pregunta": "¿Qué es una red?",
+        "pregunta": "¿Qué es red?",
         "opciones": [
             "Conexión",
             "CPU",
@@ -114,7 +114,7 @@
     {
         "tema": "Análisis Técnico y Optimización",
         "tipo": "multiple",
-        "pregunta": "¿Qué protege los datos?",
+        "pregunta": "¿Qué protege datos?",
         "opciones": [
             "Seguridad",
             "Virus",
@@ -128,7 +128,7 @@
     {
         "tema": "Análisis Técnico y Optimización",
         "tipo": "multiple",
-        "pregunta": "¿Qué mejora el rendimiento?",
+        "pregunta": "¿Qué mejora rendimiento?",
         "opciones": [
             "Borrar",
             "Ignorar",

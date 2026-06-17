@@ -110,7 +110,7 @@
     "tipo": "multiple",
     "pregunta": "¿Qué controla equipos?",
     "opciones": ["Inventario", "CPU", "RAM", "Monitor"],
-    "respuesta": ["Inventario"]
+    "respuesta": ["ICPU"]
   },
   {
     "tema": "Gestión y Verificación Técnica",
